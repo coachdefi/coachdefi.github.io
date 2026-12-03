@@ -45,3 +45,8 @@ footer p { margin: 6px 0; }
 .zoom { padding: 0; border: none; background: transparent; max-width: 100vw; max-height: 100vh; }
 .zoom::backdrop { background: rgba(5, 10, 18, 0.9); }
 .zoom img { display: block; max-width: 95vw; max-height: 92vh; border-radius: 16px; cursor: zoom-out; }
+
+.policy h1 { font-size: 1.8rem; margin: 8px 0 4px; }
+.policy h2 { margin-top: 32px; color: var(--gold); }
+.policy ul { padding-left: 20px; }
+.policy li { margin-bottom: 6px; }
